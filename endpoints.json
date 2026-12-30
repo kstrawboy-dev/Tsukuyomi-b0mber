@@ -1,0 +1,38 @@
+[
+  {
+    "name": "lenskart",
+    "method": "POST",
+    "url": "https://api-gateway.juspay.in/v1/otp/send",
+    "json": {"mobile": "91{number}"}
+  },
+  {
+    "name": "pharmeasy",
+    "method": "POST",
+    "url": "https://pharmeasy.in/api/auth/requestotp",
+    "json": {"contact_number": "{number}"}
+  },
+  {
+    "name": "swiggy",
+    "method": "POST",
+    "url": "https://profile.swiggy.com/api/v3/app/request_otp",
+    "json": {"mobile": "{number}"}
+  },
+  {
+    "name": "myntra",
+    "method": "POST",
+    "url": "https://www.myntra.com/gw/mobile-auth/otp/generate",
+    "json": {"mobile": "{number}"}
+  },
+  {
+    "name": "unacademy",
+    "method": "POST",
+    "url": "https://unacademy.com/api/v3/user/new_otp/",
+    "json": {"phone": "{number}", "country_code": "IN"}
+  },
+  {
+    "name": "confirmkt",
+    "method": "POST",
+    "url": "https://securedapi.confirmtkt.com/api/platform/registerOutput",
+    "json": {"newOtp": true, "phoneNumber": "{number}"}
+  }
+]
